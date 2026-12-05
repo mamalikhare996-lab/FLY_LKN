@@ -5,5 +5,5 @@ local isMobile = UserInputService.TouchEnabled and not UserInputService.Keyboard
 if isMobile then
     loadstring(game:HttpGet("https://raw.githubusercontent.com/mamalikhare996-lab/FLY_LKN/refs/heads/main/R15InvincibleFlyMobile.lua.txt"))()
 else
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/396abc/Script/refs/heads/main/FlyR15.lua"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/mamalikhare996-lab/FLY_LKN/refs/heads/main/R15InvincibleFlyPC.lua.txt"))()
 end
